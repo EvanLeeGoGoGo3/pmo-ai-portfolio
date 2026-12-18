@@ -3,7 +3,8 @@
 
 **Author | 作者**：Mingyang Li（李明洋）  
 **Background | 复合背景**：B.Eng. in Internet of Things Engineering (CS) · M.A. in Applied Psychology · PMI-PMP Candidate  
-**Links | 仓库主页**：`https://github.com/EvanLeeGoGoGo3/pmo-ai-portfolio`
+**Portfolio Repository | 作品集仓库**：https://github.com/EvanLeeGoGoGo3/pmo-ai-portfolio  
+**Interactive Web Demo (Module 02) | 在线交互原型**：https://evanleegogogo3.github.io/ReleaseCalendar/
 
 ---
 
@@ -20,7 +21,7 @@ This portfolio bridges **PMI / Scaled Agile PMO Governance**, **Organizational P
 | Module | Focus Area | English | 简体中文 |
 | :--- | :--- | :--- | :--- |
 | **01 · R&D Efficiency Playbook**<br>研发交付效能度量与敏捷治理手册 | 6-dimension / 23-indicator PMI & Flow taxonomy, variance drill-down decision tree, RBAC delay-attribution schema, Goodhart's Law guardrails | [README.md](./01-rnd-efficiency-playbook/README.md) · [CSV Dictionary](./01-rnd-efficiency-playbook/metrics-dictionary.csv) | [README.zh-CN.md](./01-rnd-efficiency-playbook/README.zh-CN.md) |
-| **02 · ReleaseCalendarPro**<br>跨系列版本发布日历原型系统 | Multi-series combined calendar & Gantt view, Git branch-merge metadata integration, cross-platform version mapping | [README.md](./02-release-calendar-pro/README.md) | [README.md (双语)](./02-release-calendar-pro/README.md) |
+| **02 · ReleaseCalendarPro**<br>跨系列版本发布日历原型系统 | Multi-track Month & Release Train Gantt console, cross-track handoff buffer matrix, Git branch/cherry-pick merge advisor, live PMO Risk Radar & RBAC delay attribution | [README.md](./02-release-calendar-pro/README.md) · [Product Spec](./02-release-calendar-pro/docs/PRODUCT_DESIGN.md) · [Live Demo ↗](https://evanleegogogo3.github.io/ReleaseCalendar/) | [README.md (双语)](./02-release-calendar-pro/README.md) · [使用指南](./02-release-calendar-pro/docs/USER_GUIDE.md) · [在线交互体验 ↗](https://evanleegogogo3.github.io/ReleaseCalendar/) |
 | **03 · Human-AI Creativity Lab**<br>人机协同创造力实验与序贯检验平台 | Concurrent LAN experiment client, zero-alpha-spending blind researcher console, dual-modal embedding & O'Brien-Fleming sequential pipeline (~130 participants) | [README.md](./03-human-ai-creativity-lab/README.md) | [README.zh-CN.md](./03-human-ai-creativity-lab/README.zh-CN.md) |
 
 ---
