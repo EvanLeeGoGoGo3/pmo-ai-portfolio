@@ -3,7 +3,7 @@
 
 **Author | 作者**：Mingyang Li（李明洋）  
 **Background | 复合背景**：B.Eng. in Internet of Things Engineering (CS) · M.A. in Applied Psychology · PMI-PMP Candidate  
-**Links | 仓库主页**：`https://github.com/<your-github-username>/pmo-ai-portfolio`
+**Links | 仓库主页**：`https://github.com/EvanLeeGoGoGo3/pmo-ai-portfolio`
 
 ---
 
